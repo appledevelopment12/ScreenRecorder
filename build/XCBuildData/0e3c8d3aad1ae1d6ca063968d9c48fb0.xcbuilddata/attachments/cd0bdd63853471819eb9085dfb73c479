@@ -1,0 +1,5 @@
+ extern const unsigned char Pods_ScreenRecorderVersionString[];
+ extern const double Pods_ScreenRecorderVersionNumber;
+
+ const unsigned char Pods_ScreenRecorderVersionString[] __attribute__ ((used)) = "@(#)PROGRAM:Pods_ScreenRecorder  PROJECT:Pods-1" "\n";
+ const double Pods_ScreenRecorderVersionNumber __attribute__ ((used)) = (double)1.;
